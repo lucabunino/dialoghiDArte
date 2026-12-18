@@ -35,267 +35,276 @@
     {
       "branch" : "main",
       "check" : "adapter-vercel",
-      "commit" : "dffa74a148b6978d377340f3b9747b14d9fb00c7",
-      "date" : "2026-12-18T10:20:35Z",
+      "commit" : "677c69ce71a83bf50ff36cb07be8c1c9134257c6",
+      "date" : "2026-12-18T13:46:27Z",
       "outcome" : "pass",
       "part" : "frontend",
-      "tree" : "f38f4e8ce9b8ebbd8ad3062fe4e56651f971a4e3"
+      "tree" : "7094bc7d69e55a61580e2aca69d138ced3b88f1a"
     },
     {
       "branch" : "main",
       "check" : "backup-ignored",
-      "commit" : "dffa74a148b6978d377340f3b9747b14d9fb00c7",
-      "date" : "2026-12-18T10:20:35Z",
+      "commit" : "677c69ce71a83bf50ff36cb07be8c1c9134257c6",
+      "date" : "2026-12-18T13:46:27Z",
       "note" : "_backup is not in .gitignore",
       "outcome" : "fail",
-      "tree" : "f38f4e8ce9b8ebbd8ad3062fe4e56651f971a4e3"
+      "tree" : "7094bc7d69e55a61580e2aca69d138ced3b88f1a"
     },
     {
       "branch" : "main",
       "check" : "crawl-trap",
-      "commit" : "dffa74a148b6978d377340f3b9747b14d9fb00c7",
-      "date" : "2026-12-18T10:20:35Z",
+      "commit" : "677c69ce71a83bf50ff36cb07be8c1c9134257c6",
+      "date" : "2026-12-18T13:46:27Z",
       "outcome" : "fail",
       "part" : "frontend",
-      "tree" : "f38f4e8ce9b8ebbd8ad3062fe4e56651f971a4e3"
+      "tree" : "7094bc7d69e55a61580e2aca69d138ced3b88f1a"
+    },
+    {
+      "branch" : "main",
+      "check" : "crawler-cache",
+      "commit" : "677c69ce71a83bf50ff36cb07be8c1c9134257c6",
+      "date" : "2026-12-18T13:46:27Z",
+      "outcome" : "pass",
+      "part" : "frontend",
+      "tree" : "7094bc7d69e55a61580e2aca69d138ced3b88f1a"
     },
     {
       "branch" : "main",
       "check" : "edge-cache",
-      "commit" : "dffa74a148b6978d377340f3b9747b14d9fb00c7",
-      "date" : "2026-12-18T10:20:35Z",
-      "outcome" : "fail",
+      "commit" : "677c69ce71a83bf50ff36cb07be8c1c9134257c6",
+      "date" : "2026-12-18T13:46:27Z",
+      "outcome" : "pass",
       "part" : "frontend",
-      "tree" : "f38f4e8ce9b8ebbd8ad3062fe4e56651f971a4e3"
+      "tree" : "7094bc7d69e55a61580e2aca69d138ced3b88f1a"
     },
     {
       "branch" : "main",
       "check" : "error-page",
-      "commit" : "dffa74a148b6978d377340f3b9747b14d9fb00c7",
-      "date" : "2026-12-18T10:20:35Z",
+      "commit" : "677c69ce71a83bf50ff36cb07be8c1c9134257c6",
+      "date" : "2026-12-18T13:46:27Z",
       "outcome" : "pass",
       "part" : "frontend",
-      "tree" : "f38f4e8ce9b8ebbd8ad3062fe4e56651f971a4e3"
+      "tree" : "7094bc7d69e55a61580e2aca69d138ced3b88f1a"
     },
     {
       "branch" : "main",
       "check" : "favicon",
-      "commit" : "dffa74a148b6978d377340f3b9747b14d9fb00c7",
-      "date" : "2026-12-18T10:20:35Z",
+      "commit" : "677c69ce71a83bf50ff36cb07be8c1c9134257c6",
+      "date" : "2026-12-18T13:46:27Z",
       "outcome" : "pass",
       "part" : "frontend",
-      "tree" : "f38f4e8ce9b8ebbd8ad3062fe4e56651f971a4e3"
+      "tree" : "7094bc7d69e55a61580e2aca69d138ced3b88f1a"
     },
     {
       "branch" : "main",
       "check" : "font-loading",
-      "commit" : "dffa74a148b6978d377340f3b9747b14d9fb00c7",
-      "date" : "2026-12-18T10:20:35Z",
-      "outcome" : "fail",
+      "commit" : "677c69ce71a83bf50ff36cb07be8c1c9134257c6",
+      "date" : "2026-12-18T13:46:27Z",
+      "outcome" : "pass",
       "part" : "frontend",
-      "tree" : "f38f4e8ce9b8ebbd8ad3062fe4e56651f971a4e3"
+      "tree" : "7094bc7d69e55a61580e2aca69d138ced3b88f1a"
     },
     {
       "branch" : "main",
       "check" : "head-component",
-      "commit" : "dffa74a148b6978d377340f3b9747b14d9fb00c7",
-      "date" : "2026-12-18T10:20:35Z",
+      "commit" : "677c69ce71a83bf50ff36cb07be8c1c9134257c6",
+      "date" : "2026-12-18T13:46:27Z",
       "outcome" : "fail",
       "part" : "frontend",
-      "tree" : "f38f4e8ce9b8ebbd8ad3062fe4e56651f971a4e3"
+      "tree" : "7094bc7d69e55a61580e2aca69d138ced3b88f1a"
     },
     {
       "branch" : "main",
       "check" : "html-lang",
-      "commit" : "dffa74a148b6978d377340f3b9747b14d9fb00c7",
-      "date" : "2026-12-18T10:20:35Z",
+      "commit" : "677c69ce71a83bf50ff36cb07be8c1c9134257c6",
+      "date" : "2026-12-18T13:46:27Z",
       "outcome" : "pass",
       "part" : "frontend",
-      "tree" : "f38f4e8ce9b8ebbd8ad3062fe4e56651f971a4e3"
+      "tree" : "7094bc7d69e55a61580e2aca69d138ced3b88f1a"
     },
     {
       "branch" : "main",
       "check" : "llms-txt",
-      "commit" : "dffa74a148b6978d377340f3b9747b14d9fb00c7",
-      "date" : "2026-12-18T10:20:35Z",
+      "commit" : "677c69ce71a83bf50ff36cb07be8c1c9134257c6",
+      "date" : "2026-12-18T13:46:27Z",
       "outcome" : "fail",
       "part" : "frontend",
-      "tree" : "f38f4e8ce9b8ebbd8ad3062fe4e56651f971a4e3"
+      "tree" : "7094bc7d69e55a61580e2aca69d138ced3b88f1a"
     },
     {
       "branch" : "main",
       "check" : "media-component",
-      "commit" : "dffa74a148b6978d377340f3b9747b14d9fb00c7",
-      "date" : "2026-12-18T10:20:35Z",
+      "commit" : "677c69ce71a83bf50ff36cb07be8c1c9134257c6",
+      "date" : "2026-12-18T13:46:27Z",
       "outcome" : "fail",
       "part" : "frontend",
-      "tree" : "f38f4e8ce9b8ebbd8ad3062fe4e56651f971a4e3"
+      "tree" : "7094bc7d69e55a61580e2aca69d138ced3b88f1a"
     },
     {
       "branch" : "main",
       "check" : "no-svelte-4-syntax",
-      "commit" : "dffa74a148b6978d377340f3b9747b14d9fb00c7",
-      "date" : "2026-12-18T10:20:35Z",
+      "commit" : "677c69ce71a83bf50ff36cb07be8c1c9134257c6",
+      "date" : "2026-12-18T13:46:27Z",
       "outcome" : "fail",
       "part" : "frontend",
-      "tree" : "f38f4e8ce9b8ebbd8ad3062fe4e56651f971a4e3"
+      "tree" : "7094bc7d69e55a61580e2aca69d138ced3b88f1a"
     },
     {
       "branch" : "main",
       "check" : "no-svelte-head-in-pages",
-      "commit" : "dffa74a148b6978d377340f3b9747b14d9fb00c7",
-      "date" : "2026-12-18T10:20:35Z",
+      "commit" : "677c69ce71a83bf50ff36cb07be8c1c9134257c6",
+      "date" : "2026-12-18T13:46:27Z",
       "outcome" : "fail",
       "part" : "frontend",
-      "tree" : "f38f4e8ce9b8ebbd8ad3062fe4e56651f971a4e3"
+      "tree" : "7094bc7d69e55a61580e2aca69d138ced3b88f1a"
     },
     {
       "branch" : "main",
       "check" : "npm-audit",
-      "commit" : "dffa74a148b6978d377340f3b9747b14d9fb00c7",
-      "date" : "2026-12-18T10:20:35Z",
+      "commit" : "677c69ce71a83bf50ff36cb07be8c1c9134257c6",
+      "date" : "2026-12-18T13:46:27Z",
       "note" : "no high advisories",
       "outcome" : "pass",
       "part" : "frontend",
-      "tree" : "f38f4e8ce9b8ebbd8ad3062fe4e56651f971a4e3"
+      "tree" : "7094bc7d69e55a61580e2aca69d138ced3b88f1a"
     },
     {
       "branch" : "main",
       "check" : "preload-scoped",
-      "commit" : "dffa74a148b6978d377340f3b9747b14d9fb00c7",
-      "date" : "2026-12-18T10:20:35Z",
-      "outcome" : "fail",
+      "commit" : "677c69ce71a83bf50ff36cb07be8c1c9134257c6",
+      "date" : "2026-12-18T13:46:27Z",
+      "outcome" : "pass",
       "part" : "frontend",
-      "tree" : "f38f4e8ce9b8ebbd8ad3062fe4e56651f971a4e3"
+      "tree" : "7094bc7d69e55a61580e2aca69d138ced3b88f1a"
     },
     {
       "branch" : "main",
       "check" : "repo-private",
-      "commit" : "dffa74a148b6978d377340f3b9747b14d9fb00c7",
-      "date" : "2026-12-18T10:20:35Z",
+      "commit" : "677c69ce71a83bf50ff36cb07be8c1c9134257c6",
+      "date" : "2026-12-18T13:46:27Z",
       "note" : "repo is PUBLIC",
       "outcome" : "fail",
-      "tree" : "f38f4e8ce9b8ebbd8ad3062fe4e56651f971a4e3"
+      "tree" : "7094bc7d69e55a61580e2aca69d138ced3b88f1a"
     },
     {
       "branch" : "main",
       "check" : "responsive-images",
-      "commit" : "dffa74a148b6978d377340f3b9747b14d9fb00c7",
-      "date" : "2026-12-18T10:20:35Z",
+      "commit" : "677c69ce71a83bf50ff36cb07be8c1c9134257c6",
+      "date" : "2026-12-18T13:46:27Z",
       "outcome" : "fail",
       "part" : "frontend",
-      "tree" : "f38f4e8ce9b8ebbd8ad3062fe4e56651f971a4e3"
+      "tree" : "7094bc7d69e55a61580e2aca69d138ced3b88f1a"
     },
     {
       "branch" : "main",
       "check" : "sanity-backup",
-      "commit" : "dffa74a148b6978d377340f3b9747b14d9fb00c7",
-      "date" : "2026-12-18T10:20:35Z",
+      "commit" : "677c69ce71a83bf50ff36cb07be8c1c9134257c6",
+      "date" : "2026-12-18T13:46:27Z",
       "note" : "no _backup folder",
       "outcome" : "fail",
-      "tree" : "f38f4e8ce9b8ebbd8ad3062fe4e56651f971a4e3"
+      "tree" : "7094bc7d69e55a61580e2aca69d138ced3b88f1a"
     },
     {
       "branch" : "main",
       "check" : "sanity-latest",
-      "commit" : "dffa74a148b6978d377340f3b9747b14d9fb00c7",
-      "date" : "2026-12-18T10:20:35Z",
+      "commit" : "677c69ce71a83bf50ff36cb07be8c1c9134257c6",
+      "date" : "2026-12-18T13:46:27Z",
       "note" : "sanity 7 (latest 7)",
       "outcome" : "pass",
       "part" : "backend",
-      "tree" : "f38f4e8ce9b8ebbd8ad3062fe4e56651f971a4e3"
+      "tree" : "7094bc7d69e55a61580e2aca69d138ced3b88f1a"
     },
     {
       "branch" : "main",
       "check" : "sanity-server-only",
-      "commit" : "dffa74a148b6978d377340f3b9747b14d9fb00c7",
-      "date" : "2026-12-18T10:20:35Z",
+      "commit" : "677c69ce71a83bf50ff36cb07be8c1c9134257c6",
+      "date" : "2026-12-18T13:46:27Z",
       "outcome" : "pass",
       "part" : "frontend",
-      "tree" : "f38f4e8ce9b8ebbd8ad3062fe4e56651f971a4e3"
+      "tree" : "7094bc7d69e55a61580e2aca69d138ced3b88f1a"
     },
     {
       "branch" : "main",
       "check" : "seo-files",
-      "commit" : "dffa74a148b6978d377340f3b9747b14d9fb00c7",
-      "date" : "2026-12-18T10:20:35Z",
+      "commit" : "677c69ce71a83bf50ff36cb07be8c1c9134257c6",
+      "date" : "2026-12-18T13:46:27Z",
       "outcome" : "pass",
       "part" : "frontend",
-      "tree" : "f38f4e8ce9b8ebbd8ad3062fe4e56651f971a4e3"
+      "tree" : "7094bc7d69e55a61580e2aca69d138ced3b88f1a"
     },
     {
       "branch" : "main",
       "check" : "studio-auto-updates-off",
-      "commit" : "dffa74a148b6978d377340f3b9747b14d9fb00c7",
-      "date" : "2026-12-18T10:20:35Z",
+      "commit" : "677c69ce71a83bf50ff36cb07be8c1c9134257c6",
+      "date" : "2026-12-18T13:46:27Z",
       "outcome" : "pass",
       "part" : "backend",
-      "tree" : "f38f4e8ce9b8ebbd8ad3062fe4e56651f971a4e3"
+      "tree" : "7094bc7d69e55a61580e2aca69d138ced3b88f1a"
     },
     {
       "branch" : "main",
       "check" : "studio-media-plugin",
-      "commit" : "dffa74a148b6978d377340f3b9747b14d9fb00c7",
-      "date" : "2026-12-18T10:20:35Z",
+      "commit" : "677c69ce71a83bf50ff36cb07be8c1c9134257c6",
+      "date" : "2026-12-18T13:46:27Z",
       "outcome" : "fail",
       "part" : "backend",
-      "tree" : "f38f4e8ce9b8ebbd8ad3062fe4e56651f971a4e3"
+      "tree" : "7094bc7d69e55a61580e2aca69d138ced3b88f1a"
     },
     {
       "branch" : "main",
       "check" : "studio-plain-schemas",
-      "commit" : "dffa74a148b6978d377340f3b9747b14d9fb00c7",
-      "date" : "2026-12-18T10:20:35Z",
+      "commit" : "677c69ce71a83bf50ff36cb07be8c1c9134257c6",
+      "date" : "2026-12-18T13:46:27Z",
       "outcome" : "pass",
       "part" : "backend",
-      "tree" : "f38f4e8ce9b8ebbd8ad3062fe4e56651f971a4e3"
+      "tree" : "7094bc7d69e55a61580e2aca69d138ced3b88f1a"
     },
     {
       "branch" : "main",
       "check" : "studio-seo-fields",
-      "commit" : "dffa74a148b6978d377340f3b9747b14d9fb00c7",
-      "date" : "2026-12-18T10:20:35Z",
+      "commit" : "677c69ce71a83bf50ff36cb07be8c1c9134257c6",
+      "date" : "2026-12-18T13:46:27Z",
       "outcome" : "fail",
       "part" : "backend",
-      "tree" : "f38f4e8ce9b8ebbd8ad3062fe4e56651f971a4e3"
+      "tree" : "7094bc7d69e55a61580e2aca69d138ced3b88f1a"
     },
     {
       "branch" : "main",
       "check" : "svelte-latest",
-      "commit" : "dffa74a148b6978d377340f3b9747b14d9fb00c7",
-      "date" : "2026-12-18T10:20:35Z",
+      "commit" : "677c69ce71a83bf50ff36cb07be8c1c9134257c6",
+      "date" : "2026-12-18T13:46:27Z",
       "note" : "svelte 5 (latest 5)",
       "outcome" : "pass",
       "part" : "frontend",
-      "tree" : "f38f4e8ce9b8ebbd8ad3062fe4e56651f971a4e3"
+      "tree" : "7094bc7d69e55a61580e2aca69d138ced3b88f1a"
     },
     {
       "branch" : "main",
       "check" : "sveltekit-latest",
-      "commit" : "dffa74a148b6978d377340f3b9747b14d9fb00c7",
-      "date" : "2026-12-18T10:20:35Z",
+      "commit" : "677c69ce71a83bf50ff36cb07be8c1c9134257c6",
+      "date" : "2026-12-18T13:46:27Z",
       "note" : "@sveltejs/kit 3 (latest 3)",
       "outcome" : "pass",
       "part" : "frontend",
-      "tree" : "f38f4e8ce9b8ebbd8ad3062fe4e56651f971a4e3"
+      "tree" : "7094bc7d69e55a61580e2aca69d138ced3b88f1a"
     },
     {
       "branch" : "main",
       "check" : "swiper-element-api",
-      "commit" : "dffa74a148b6978d377340f3b9747b14d9fb00c7",
-      "date" : "2026-12-18T10:20:35Z",
+      "commit" : "677c69ce71a83bf50ff36cb07be8c1c9134257c6",
+      "date" : "2026-12-18T13:46:27Z",
       "outcome" : "pass",
       "part" : "frontend",
-      "tree" : "f38f4e8ce9b8ebbd8ad3062fe4e56651f971a4e3"
+      "tree" : "7094bc7d69e55a61580e2aca69d138ced3b88f1a"
     },
     {
       "branch" : "main",
       "check" : "vercel-ignore-build",
-      "commit" : "dffa74a148b6978d377340f3b9747b14d9fb00c7",
-      "date" : "2026-12-18T10:20:35Z",
-      "outcome" : "fail",
+      "commit" : "677c69ce71a83bf50ff36cb07be8c1c9134257c6",
+      "date" : "2026-12-18T13:46:27Z",
+      "outcome" : "pass",
       "part" : "frontend",
-      "tree" : "f38f4e8ce9b8ebbd8ad3062fe4e56651f971a4e3"
+      "tree" : "7094bc7d69e55a61580e2aca69d138ced3b88f1a"
     }
   ],
   "state" : "live",
