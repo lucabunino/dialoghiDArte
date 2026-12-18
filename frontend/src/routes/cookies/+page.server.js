@@ -1,4 +1,4 @@
-import { getCookies } from '$lib/utils/sanity';
+import { getCookies } from '#lib/utils/sanity.js';
 import { error } from '@sveltejs/kit';
 
 export async function load({ url }) {

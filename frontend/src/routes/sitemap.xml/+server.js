@@ -1,6 +1,6 @@
-import { getArchive } from '$lib/utils/sanity';
-import { getWhatWeDos } from '$lib/utils/sanity';
-import { getPublications } from '$lib/utils/sanity';
+import { getArchive } from '#lib/utils/sanity.js';
+import { getWhatWeDos } from '#lib/utils/sanity.js';
+import { getPublications } from '#lib/utils/sanity.js';
 
 export async function GET() {
   // Fetch data from Sanity

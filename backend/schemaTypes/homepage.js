@@ -1,4 +1,8 @@
-import { UserIcon, UsersIcon, DownloadIcon, EnvelopeIcon, TextIcon } from '@sanity/icons'
+import {UserIcon} from '@sanity/icons/User'
+import {UsersIcon} from '@sanity/icons/Users'
+import {DownloadIcon} from '@sanity/icons/Download'
+import {EnvelopeIcon} from '@sanity/icons/Envelope'
+import {TextIcon} from '@sanity/icons/Text'
 
 export default {
   name: 'homepage',

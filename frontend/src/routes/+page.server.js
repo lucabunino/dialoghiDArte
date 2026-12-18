@@ -1,8 +1,8 @@
-import { getHomepage } from '$lib/utils/sanity';
-import { getWhatWeDosHomepage } from '$lib/utils/sanity';
-import { getPeopleHomepage } from '$lib/utils/sanity';
-import { getPublicationsHomepage } from '$lib/utils/sanity';
-import { getArchiveHomepage } from '$lib/utils/sanity';
+import { getHomepage } from '#lib/utils/sanity.js';
+import { getWhatWeDosHomepage } from '#lib/utils/sanity.js';
+import { getPeopleHomepage } from '#lib/utils/sanity.js';
+import { getPublicationsHomepage } from '#lib/utils/sanity.js';
+import { getArchiveHomepage } from '#lib/utils/sanity.js';
 import { error } from '@sveltejs/kit';
 
 export async function load({ url }) {

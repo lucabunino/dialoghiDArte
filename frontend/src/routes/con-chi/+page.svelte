@@ -1,6 +1,6 @@
 <script>
   const { data } = $props()
-  import { urlFor } from '$lib/utils/image';
+  import { urlFor } from '#lib/utils/image.js';
 </script>
 
 <section class="list">

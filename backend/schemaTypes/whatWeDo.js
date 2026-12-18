@@ -1,4 +1,8 @@
-import {ProjectsIcon, SchemaIcon, TokenIcon, StarIcon, EditIcon} from '@sanity/icons';
+import {ProjectsIcon} from '@sanity/icons/Projects'
+import {SchemaIcon} from '@sanity/icons/Schema'
+import {TokenIcon} from '@sanity/icons/Token'
+import {StarIcon} from '@sanity/icons/Star'
+import {EditIcon} from '@sanity/icons/Edit'
 
 export default {
   name: 'whatWeDo',

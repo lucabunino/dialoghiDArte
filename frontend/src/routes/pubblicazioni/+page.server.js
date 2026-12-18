@@ -1,5 +1,5 @@
-import { getPublications } from '$lib/utils/sanity';
-import { getPublicationsEditors } from '$lib/utils/sanity';
+import { getPublications } from '#lib/utils/sanity.js';
+import { getPublicationsEditors } from '#lib/utils/sanity.js';
 import { error } from '@sveltejs/kit';
 
 export async function load({ url }) {

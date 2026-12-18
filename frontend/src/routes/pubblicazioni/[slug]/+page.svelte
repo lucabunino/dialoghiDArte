@@ -1,23 +1,37 @@
 <script>
   const { data } = $props()
   
-  import { urlFor } from '$lib/utils/image';
+  import { urlFor } from '#lib/utils/image.js';
   import { PortableText } from '@portabletext/svelte'
-  import PortableTextStyle from '$lib/components/portableTextStyle.svelte';
-  import { pushState } from '$app/navigation';
+  import PortableTextStyle from '#lib/components/portableTextStyle.svelte';
+  import { goto } from '$app/navigation';
 
   let innerWidth = $state()
 
   function openNewsletter() {
-    pushState('', { showNewsletter: true }, '#newsletter');
+    goto('', { shallow: true, state: { showNewsletter: true } });
   }
 </script>
 
 <svelte:head>
   <title>{data.seo[0].SEOTitle ? data.seo[0].SEOTitle : ''} | {data.publication[0].title}</title>
-  <meta property="og:title" content="{data.seo[0].SEOTitle ? data.seo[0].SEOTitle : ''} | {data.publication[0].title}">
-  <meta property="og:image" content={urlFor(data.publication[0].image ? data.publication[0].image : data.publication[0].thumbnail).width(innerWidth > 600 ? 1280 : 900)}>
-  <meta property="og:site_name" content="{data.seo[0].SEOTitle ? data.seo[0].SEOTitle : ''} | {data.publication[0].title}">
+
+  <meta
+    property="og:title"
+    content="{data.seo[0].SEOTitle ? data.seo[0].SEOTitle : ''} | {data.publication[0].title}"
+  />
+
+  <meta
+    property="og:image"
+    content={urlFor(data.publication[0].image
+      ? data.publication[0].image
+      : data.publication[0].thumbnail).width(innerWidth > 600 ? 1280 : 900)}
+  />
+
+  <meta
+    property="og:site_name"
+    content="{data.seo[0].SEOTitle ? data.seo[0].SEOTitle : ''} | {data.publication[0].title}"
+  />
 </svelte:head>
 
 <svelte:window bind:innerWidth></svelte:window>
@@ -94,26 +108,33 @@
         <a href={data.publication[0].buyLink} target="_blank"><p class="buy underline active inverted">Dove acquistare →</p></a>
       {/if}
     </div>
-    <img class="img horizontal" src={urlFor(data.publication[0].image ? data.publication[0].image : data.publication[0].thumbnail).width(innerWidth > 600 ? 1280 : 900)} alt="">
+
+    <img
+      class="img horizontal"
+      src={urlFor(data.publication[0].image
+        ? data.publication[0].image
+        : data.publication[0].thumbnail).width(innerWidth > 600 ? 1280 : 900)}
+      alt=""
+    />
   </div>
 </section>
 
 
 <style>
-img {
-  background-color: var(--lightBlue);
-  object-fit: contain;
-}
-.subscribe {
-  margin-top: calc(var(--margin)*1.5);
-  max-width: 400px;
-}
-.buy {
-  margin-top: calc(var(--margin)*1.5);
-}
-@media screen and (max-width: 600px) {
-  .horizontal {
-    aspect-ratio: 4/5;
+  img {
+    background-color: var(--lightBlue);
+    object-fit: contain;
   }
-}
+  .subscribe {
+    margin-top: calc(var(--margin)*1.5);
+    max-width: 400px;
+  }
+  .buy {
+    margin-top: calc(var(--margin)*1.5);
+  }
+  @media screen and (max-width: 600px) {
+    .horizontal {
+      aspect-ratio: 4/5;
+    }
+  }
 </style>

@@ -1,5 +1,5 @@
-import { getSEO } from '$lib/utils/sanity';
-import { getContacts } from '$lib/utils/sanity';
+import { getSEO } from '#lib/utils/sanity.js';
+import { getContacts } from '#lib/utils/sanity.js';
 import { error } from '@sveltejs/kit';
 
 export async function load({ url }) {

@@ -1,9 +1,9 @@
 <script>
   const { data } = $props()
 
-  import { urlFor } from '$lib/utils/image';
+  import { urlFor } from '#lib/utils/image.js';
   import { PortableText } from '@portabletext/svelte'
-  import PortableTextStyle from '$lib/components/portableTextStyle.svelte';
+  import PortableTextStyle from '#lib/components/portableTextStyle.svelte';
 
   let innerWidth = $state()
 </script>
@@ -12,7 +12,7 @@
 
 <section class="single">
   <div class="navigator">
-    <a class="prev underline" href="/#chi-siamo" data-sveltekit-noscroll>← Indietro</a>
+    <a class="prev underline" href="/#chi-siamo" data-sveltekit-reset="false">← Indietro</a>
   </div>
   <div class="headings">
     <div class="titles">

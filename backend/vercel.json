@@ -1,0 +1,9 @@
+{
+	"redirects": [
+		{
+			"source": "/:path*",
+			"destination": "https://dialoghidarte.sanity.studio/:path*",
+			"permanent": true
+		}
+	]
+}

@@ -8,18 +8,21 @@
 		"preview": "vite preview"
 	},
 	"devDependencies": {
-		"@portabletext/svelte": "^2.1.11",
-		"@sanity/client": "^6.21.3",
-		"@sanity/image-url": "^1.0.2",
-		"@sveltejs/adapter-auto": "^3.0.0",
-		"@sveltejs/adapter-vercel": "^5.4.4",
-		"@sveltejs/kit": "^2.0.0",
-		"@sveltejs/vite-plugin-svelte": "^4.0.0-next.6",
-		"svelte": "^5.0.0-next.1",
-		"vite": "^5.0.3"
+		"@portabletext/svelte": "^4.0.1",
+		"@sanity/client": "^8.18.0",
+		"@sanity/image-url": "^2.2.0",
+		"@sveltejs/adapter-vercel": "^7.0.5",
+		"@sveltejs/kit": "^3.5.3",
+		"@sveltejs/vite-plugin-svelte": "^7.3.3",
+		"svelte": "^5.61.1",
+		"vite": "^8.4.4"
 	},
 	"type": "module",
 	"dependencies": {
-		"swiper": "^11.1.14"
+		"swiper": "^14.5.0"
+	},
+	"imports": {
+		"#lib": "./src/lib/index.js",
+		"#lib/*": "./src/lib/*"
 	}
 }

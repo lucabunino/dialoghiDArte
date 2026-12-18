@@ -1,4 +1,6 @@
-import { HomeIcon, EarthGlobeIcon, EnvelopeIcon} from '@sanity/icons'
+import {HomeIcon} from '@sanity/icons/Home'
+import {EarthGlobeIcon} from '@sanity/icons/EarthGlobe'
+import {EnvelopeIcon} from '@sanity/icons/Envelope'
 
 export const myStructure = (S, context) => {
   const entities = [

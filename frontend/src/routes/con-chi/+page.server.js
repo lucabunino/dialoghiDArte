@@ -1,4 +1,4 @@
-import { getPeople } from '$lib/utils/sanity';
+import { getPeople } from '#lib/utils/sanity.js';
 import { error } from '@sveltejs/kit';
 
 export async function load({ url }) {

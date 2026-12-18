@@ -1,9 +1,9 @@
 <script>
   const { data } = $props()
 
-  import { urlFor } from '$lib/utils/image';
+  import { urlFor } from '#lib/utils/image.js';
   import { PortableText } from '@portabletext/svelte'
-  import PortableTextStyle from '$lib/components/portableTextStyle.svelte';
+  import PortableTextStyle from '#lib/components/portableTextStyle.svelte';
 
   let innerWidth = $state()
 </script>
